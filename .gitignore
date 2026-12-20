@@ -1,0 +1,19 @@
+# Local private configs & secrets
+config.local.json
+.env
+.env.*
+*.key
+*.pem
+ref_file_uris.json
+.*manifest*.json
+
+# Local personal face photos & generated outputs
+assets/my_face_refs/
+output/
+废片库/
+
+# OS & Python cache
+.DS_Store
+__pycache__/
+*.pyc
+.venv/

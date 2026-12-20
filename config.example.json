@@ -1,0 +1,23 @@
+{
+  "gemini_cli": "gemini-api",
+  "model": "gemini-nano-banana-3",
+  "aspect_ratio": "3:4",
+  "image_size": "4K",
+  "thinking_level": "high",
+  "input_resolution": "high",
+  "output_mime_type": "image/jpeg",
+  "concurrency": 6,
+  "face_refs_dir": "./assets/my_face_refs",
+  "output_dir": "./output/portrait_shoot",
+  "subject_profile": {
+    "age_vibe": "composed 25-year-old East Asian man",
+    "height_cm": 178,
+    "head_to_body_ratio": "7.8",
+    "shoulder_build": "broad, straight, well-structured shoulders",
+    "arm_build": "moderately filled-out lightly toned masculine arms with subtle understated fitness contour",
+    "glasses_note": "thin metallic half-rim rounded-square eyeglasses with clear lower rim (set empty if no glasses)",
+    "hair_note": "clean mature short textured black hair with neat tapered sides and airy lifted front volume",
+    "skin_note": "smooth, even, taut, luminous translucent healthy skin; strictly zero eye-corner wrinkles, zero under-eye lines, zero cheek dimples; ultra-fine microscopic natural skin texture holding up cleanly at 4K zoom"
+  },
+  "camera_profile": "Sony A7M5 full-frame mirrorless camera with Sony FE G Master prime lenses (35mm/50mm/85mm f/1.4 GM)"
+}
